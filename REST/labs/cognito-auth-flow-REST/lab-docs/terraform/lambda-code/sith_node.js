@@ -44,11 +44,9 @@ async function markTokenUsed(tokenId, route) {
 exports.handler = async (event) => {
     console.log("Incoming event:", JSON.stringify(event));
 
-    // Query string keeps the original Sith route greeting behavior.
     const params = event.queryStringParameters || {};
     const name = params.name || "Chewbacca";
 
-    // x-token-id links this route invocation back to the helper-created record.
     const tokenId = getHeader(event, "x-token-id");
     const tokenTracking = {
         table: TOKEN_TABLE_NAME,
@@ -68,7 +66,6 @@ exports.handler = async (event) => {
         }
     }
 
-    // Return the original route response plus token tracking telemetry.
     const response = {
         message: `WELCOME ${name.toUpperCase()}. THE NODE SITH ROUTE HAS FELT YOUR PRESENCE.`,
         runtime: "node-sith",

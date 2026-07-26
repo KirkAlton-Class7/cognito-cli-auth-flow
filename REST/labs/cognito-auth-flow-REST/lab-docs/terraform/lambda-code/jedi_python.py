@@ -52,11 +52,9 @@ def mark_token_used(token_id, route):
 def lambda_handler(event, context):
     print("Incoming event:", json.dumps(event))
 
-    # Query string keeps the original Jedi route greeting behavior.
     params = event.get("queryStringParameters") or {}
     name = params.get("name", "Chewbacca")
 
-    # x-token-id links this route invocation back to the helper-created record.
     token_id = get_header(event, "x-token-id")
     token_tracking = {
         "table": TOKEN_TABLE_NAME,
@@ -74,7 +72,6 @@ def lambda_handler(event, context):
             token_tracking["status"] = "update-failed"
             token_tracking["error"] = str(exc)
 
-    # Return the original route response plus token tracking telemetry.
     response = {
         "message": f"Welcome {name}. The Python Jedi Council accepts your request.",
         "runtime": "python-jedi",

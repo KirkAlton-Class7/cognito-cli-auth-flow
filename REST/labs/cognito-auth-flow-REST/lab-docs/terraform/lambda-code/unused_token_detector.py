@@ -7,7 +7,7 @@ import boto3
 # CONFIGURATION
 # ==================================================
 
-TOKEN_TABLE_NAME = os.getenv("TOKEN_TABLE_NAME", "jedi-token-holocron")
+TOKEN_TABLE_NAME = os.getenv("TOKEN_TABLE_NAME", "token-holocron")
 TOKEN_UNUSED_MINUTES = int(os.getenv("TOKEN_UNUSED_MINUTES", "10"))
 
 
@@ -62,7 +62,6 @@ def lambda_handler(event, context):
         username = item.get("username", "<unknown-user>")
         issued_at_raw = item.get("issued_at")
 
-        # Detector records need issued_at so age can be calculated correctly.
         if not issued_at_raw:
             print(f"Skipping token {token_id}: issued_at is missing")
             continue
@@ -76,7 +75,6 @@ def lambda_handler(event, context):
         age = now - issued_at
         if age > cutoff:
             alerts += 1
-            # CloudWatch metric filters use this ALERT prefix.
             print(
                 "ALERT: Token unused "
                 f"for user {username}; token_id={token_id}; "

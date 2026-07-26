@@ -1,44 +1,50 @@
 # ================================================================
 # TERRAFORM PROVIDERS
 # ================================================================
-# Remove blocks for providers that aren't used.
 
 # ----------------------------------------------------------------
-# Required Providers
+# Required Terraform And Providers
 # ----------------------------------------------------------------
 terraform {
+  required_version = ">= 1.10.0"
+
   required_providers {
     aws = {
       source  = "hashicorp/aws"
       version = "~> 6.46.0"
-      # Documentation - Google Provider
+      # Documentation - AWS Provider
       # https://registry.terraform.io/providers/hashicorp/aws/latest
+    }
+
+    archive = {
+      source  = "hashicorp/archive"
+      version = "~> 2.7"
+      # Documentation - Archive Provider
+      # https://registry.terraform.io/providers/hashicorp/archive/latest
     }
 
     random = {
       source  = "hashicorp/random"
-      version = "3.9.0"
+      version = "~> 3.7"
       # Documentation - Random Provider
       # https://registry.terraform.io/providers/hashicorp/random/latest
-    }
-    local = {
-      source  = "hashicorp/local"
-      version = "~> 2.9"
-      # Documentation - Local Provider
-      # https://registry.terraform.io/providers/hashicorp/local/latest
     }
   }
 }
 
 provider "aws" {
-  region  = "us-west-2"
-  profile = "default"
+  region  = var.aws_region
+  profile = var.aws_profile
+
+  default_tags {
+    tags = local.common_tags
+  }
 }
 
-provider "random" {
+provider "archive" {
   # no config needed
 }
 
-provider "local" {
+provider "random" {
   # no config needed
 }
