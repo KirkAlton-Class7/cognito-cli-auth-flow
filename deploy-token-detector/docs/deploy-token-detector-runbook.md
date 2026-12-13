@@ -88,10 +88,10 @@ CloudWatch metric filters and SNS surface unused-token alerts
 
 An environment file helps simplify deployment and provides a record of planned values and resource outputs. You will copy the dotenv template, rename the copy to `.env`, update initial values, then reload it before running commands that depend on those values.
 
-Copy the template:
+From inside the Cognito checkout, copy the template.
 
 ```bash
-export REPO_ROOT="/Users/kirk/devsecops/cognito-cli-auth-flow"
+export REPO_ROOT="$(git rev-parse --show-toplevel)"
 cd "$REPO_ROOT"
 
 cp "$REPO_ROOT/deploy-token-detector/env.example" \
@@ -116,10 +116,10 @@ Open `.env` in VS Code or your editor of choice:
 code "$ENV_FILE"
 ```
 
-In `.env`, update the foundational inputs and API base value before building:
+In `.env`, update the foundational inputs and API base value before building. Run `git rev-parse --show-toplevel` inside the Cognito checkout and paste its output as the value of `REPO_ROOT`.
 
 ```bash
-REPO_ROOT="/Users/kirk/devsecops/cognito-cli-auth-flow"
+REPO_ROOT="/absolute/path/to/cognito-cli-auth-flow"
 AWS_ACCOUNT_ID="123456789012"
 AWS_REGION="us-east-1"
 PROJECT_NAME="chewbacca-auth-rest"

@@ -68,10 +68,10 @@ Task details:
 
 An environment file helps simplify teardown and provides a record of planned values and resource outputs. Copy the dotenv template, rename the copy to `.env`, update the values for the environment you want to remove, then reload it before running commands that depend on those values.
 
-Copy the template if `.env` does not already exist:
+From inside the Cognito checkout, copy the template if `.env` does not already exist.
 
 ```bash
-export REPO_ROOT="/Users/kirk/devsecops/cognito-cli-auth-flow"
+export REPO_ROOT="$(git rev-parse --show-toplevel)"
 export ENV_FILE="$REPO_ROOT/deploy-token-detector/labs/token-detector/.env"
 
 cp "$REPO_ROOT/deploy-token-detector/labs/token-detector/env.example" "$ENV_FILE"

@@ -86,8 +86,10 @@ API Gateway's `aws_api_gateway_account` setting is account-and-Region scoped. If
 
 ## Deploy
 
+Start in the Cognito checkout.
+
 ```bash
-cd /Users/kirk/devsecops/cognito-cli-auth-flow/REST/labs/cognito-auth-flow-REST/lab-docs/terraform-temp
+cd "$(git rev-parse --show-toplevel)/REST/labs/cognito-auth-flow-REST/lab-docs/terraform"
 cp terraform.tfvars.example terraform.tfvars
 ```
 

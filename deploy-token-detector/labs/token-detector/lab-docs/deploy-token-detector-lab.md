@@ -115,10 +115,10 @@ Open `.env` in VS Code or your editor of choice:
 code "$LAB_ENV"
 ```
 
-In `.env`, update the foundational inputs and API base value before building:
+In `.env`, update the foundational inputs and API base value before building. Run `git rev-parse --show-toplevel` inside the Cognito checkout and paste its output as the value of `LAB_REPO`.
 
 ```bash
-LAB_REPO="/Users/kirk/devsecops/cognito-cli-auth-flow"
+LAB_REPO="/absolute/path/to/cognito-cli-auth-flow"
 AWS_ACCOUNT_ID="123456789012"
 AWS_REGION="us-east-1"
 PROJECT_NAME="chewbacca-auth-rest"
