@@ -1,0 +1,118 @@
+-
+  id: FIND-001
+  dimension: Identity
+  aspect: Purpose clarity
+  status: open
+  observation: "an AWS Cognito authentication-flow reference repository with HTTP API, REST API, Lambda route handlers, MFA/token helper scripts, Terraform infrastructure, and lab-oriented documentation."
+  evidence:
+    - EVID-001
+  interpretation: "Teach and demonstrate Cognito authentication flows using API Gateway, Lambda, JWT/access tokens, software-token MFA, protected routes, and token-use tracking extensions."
+  impact:
+    maintainability: Positive
+    security: Contextual
+    reliability: Contextual
+    scalability: Contextual
+    onboarding: Positive
+    operations: Contextual
+    portfolio_value: Positive
+  confidence: High
+  severity: Informational
+  priority: 3
+  relates_to:
+    components:
+      - COMP-001
+      - COMP-002
+      - COMP-003
+    files:
+      - README.md
+    risks:
+      []
+    remediation:
+      []
+    reports:
+      - reports/repository-intelligence.md
+    ontology:
+      - ARCH-001
+  created_at: "2026-08-06T19:31:53.145946+00:00"
+  last_updated: "2026-08-06T19:31:53.145946+00:00"
+-
+  id: FIND-002
+  dimension: Structure
+  aspect: Repository topology
+  status: open
+  observation: "Repository contains 284 files, 33 directories, and major areas: HTTPS, REST, deploy-token-detector, shared, assets."
+  evidence:
+    - EVID-002
+  interpretation: The repository is organized as a multi-area learning and implementation workspace rather than a single package.
+  impact:
+    maintainability: Mixed
+    security: Neutral
+    reliability: Neutral
+    scalability: Mixed
+    onboarding: Mixed
+    operations: Neutral
+    portfolio_value: Positive
+  confidence: High
+  severity: Medium
+  priority: 3
+  relates_to:
+    components:
+      - COMP-001
+      - COMP-002
+      - COMP-003
+      - COMP-004
+      - COMP-005
+      - COMP-006
+    files:
+      []
+    risks:
+      []
+    remediation:
+      - REM-001
+    reports:
+      - reports/quality.md
+    ontology:
+      - ARCH-001
+  created_at: "2026-08-06T19:31:53.145946+00:00"
+  last_updated: "2026-08-06T19:31:53.145946+00:00"
+-
+  id: FIND-003
+  dimension: Context
+  aspect: Infrastructure as code
+  status: open
+  observation: 32 Terraform files detected with AWS infrastructure definitions.
+  evidence:
+    - EVID-003
+  interpretation: "Infrastructure is reproducible, but generated state or plan artifacts should remain excluded from source control."
+  impact:
+    maintainability: Positive
+    security: Mixed
+    reliability: Positive
+    scalability: Positive
+    onboarding: Positive
+    operations: Positive
+    portfolio_value: Positive
+  confidence: High
+  severity: Medium
+  priority: 2
+  relates_to:
+    components:
+      - COMP-001
+      - COMP-002
+      - COMP-003
+      - COMP-004
+      - COMP-005
+      - COMP-006
+    files:
+      []
+    risks:
+      - RISK-001
+    remediation:
+      - REM-002
+    reports:
+      - reports/security.md
+      - reports/architecture.md
+    ontology:
+      - ARCH-002
+  created_at: "2026-08-06T19:31:53.145946+00:00"
+  last_updated: "2026-08-06T19:31:53.145946+00:00"

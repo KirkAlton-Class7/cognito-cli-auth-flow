@@ -1,0 +1,30 @@
+-
+  id: SVC-001
+  name: HTTP API Implementation
+  component_id: COMP-001
+  summary: Cognito JWT authorizer implementation using API Gateway HTTP API.
+-
+  id: SVC-002
+  name: REST API Implementation
+  component_id: COMP-002
+  summary: Cognito User Pool authorizer implementation using API Gateway REST API and Terraform resources.
+-
+  id: SVC-003
+  name: Token Detector Extension
+  component_id: COMP-003
+  summary: "Token-use tracking extension with supporting Lambda code, scripts, runbooks, and labs."
+-
+  id: SVC-004
+  name: Shared Lambda Handlers
+  component_id: COMP-004
+  summary: Jedi Python and Sith Node.js route handlers reused by implementations.
+-
+  id: SVC-005
+  name: Token Helper Scripts
+  component_id: COMP-005
+  summary: "Python helper scripts for SECRET_HASH generation, token retrieval, and token claim inspection."
+-
+  id: SVC-006
+  name: Screenshot Assets
+  component_id: COMP-006
+  summary: Screenshot sequence supporting lab walkthroughs.

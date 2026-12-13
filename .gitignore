@@ -148,3 +148,10 @@ rendered/*
 # ───────────────────────────────
 
 backup/
+# ───────────────────────────────
+# Repository Intelligence Knowledge Base
+# ───────────────────────────────
+RIKB/
+
+# Share the reviewed repository knowledge base.
+!/rikb/

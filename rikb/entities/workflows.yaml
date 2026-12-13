@@ -1,0 +1,15 @@
+-
+  id: WF-001
+  name: HTTP API deployment workflow
+  path: HTTPS/docs/RUNBOOK-CLI.md
+  type: deployment
+-
+  id: WF-002
+  name: REST API deployment workflow
+  path: REST/docs/RUNBOOK-CLI.md
+  type: deployment
+-
+  id: WF-003
+  name: Token detector deployment workflow
+  path: deploy-token-detector/docs/deploy-token-detector-runbook.md
+  type: extension_deployment

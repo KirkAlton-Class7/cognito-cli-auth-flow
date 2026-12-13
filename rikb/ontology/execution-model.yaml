@@ -1,0 +1,13 @@
+execution_model: "Users follow CLI or console runbooks, package Lambda handlers, deploy HTTP API or REST API implementations, authenticate through Cognito, retrieve tokens with helper scripts, and validate protected API routes."
+entry_points:
+  - README.md
+  - HTTPS/README.md
+  - REST/README.md
+  - deploy-token-detector/README.md
+  - shared/scripts/easier_get_token.py
+  - shared/scripts/flavor_get_token.py
+validation_commands:
+  - python shared/scripts/easier_get_token.py
+  - python shared/scripts/flavor_get_token.py
+  - "terraform -chdir=REST/terraform validate"
+last_updated: "2026-08-06T19:31:53.145946+00:00"

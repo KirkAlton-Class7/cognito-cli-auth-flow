@@ -1,0 +1,42 @@
+id: REPO-001
+type: repository
+name: cognito-cli-auth-flow
+purpose: "Teach and demonstrate Cognito authentication flows using API Gateway, Lambda, JWT/access tokens, software-token MFA, protected routes, and token-use tracking extensions."
+audience: "Learners, repository author, cloud/security engineers, DevSecOps practitioners, and reviewers evaluating AWS authentication patterns."
+repository_type: Learning repository with deployable AWS examples
+execution_model: "Users follow CLI or console runbooks, package Lambda handlers, deploy HTTP API or REST API implementations, authenticate through Cognito, retrieve tokens with helper scripts, and validate protected API routes."
+trust_boundary: Local developer workstation and helper scripts authenticate to AWS services; Cognito issues tokens; API Gateway validates tokens before invoking Lambda integrations.
+technology_stack:
+  - Python
+  - Node.js / JavaScript
+  - Terraform
+  - Markdown Documentation
+cloud_services:
+  - Amazon Cognito
+  - Amazon API Gateway
+  - AWS Lambda
+  - Amazon CloudWatch
+  - Amazon DynamoDB
+  - Amazon EventBridge
+  - AWS WAF
+  - Amazon S3
+  - AWS IAM
+  - Amazon Bedrock
+  - Amazon SNS
+languages:
+  - Python
+  - JavaScript
+  - Terraform
+frameworks:
+  - AWS SDK for Python
+  - Terraform AWS Provider
+deployment_model: "Manual and Terraform-supported AWS deployment across Cognito, API Gateway, Lambda, IAM, CloudWatch, DynamoDB, EventBridge, and WAF resources depending on implementation path."
+security_model: "Cognito User Pools issue identity tokens/access tokens, API Gateway authorizers protect Jedi/Sith routes, Lambda handlers remain intentionally simple, and helper scripts support token acquisition and inspection."
+cicd_model: GitHub Actions
+maturity: Production candidate learning repository
+portfolio_value: Strong portfolio value as a clear cloud-security authentication lab that compares HTTP API and REST API Cognito patterns with practical validation scripts and screenshots.
+evidence:
+  - EVID-001
+  - EVID-002
+confidence: High
+last_updated: "2026-08-06T19:31:53.145946+00:00"

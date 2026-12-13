@@ -1,0 +1,14 @@
+-
+  id: OPP-001
+  summary: "Add a lightweight validation inventory documenting exact commands for token helper, Terraform, and route checks."
+  evidence:
+    - EVID-001
+  expected_benefit: Improves repeatability for learners and maintainers.
+  priority: 2
+-
+  id: OPP-002
+  summary: "Clarify which generated Lambda zip, Terraform state, and plan files should never be committed."
+  evidence:
+    - EVID-002
+  expected_benefit: Reduces repository noise and accidental exposure risk.
+  priority: 2

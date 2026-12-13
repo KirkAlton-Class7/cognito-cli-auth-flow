@@ -1,0 +1,4 @@
+-
+  id: ASSUME-001
+  summary: "The repository is intentionally educational and should be evaluated as a learning repository with deployable examples, not as a hardened production service."
+  confidence: High

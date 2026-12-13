@@ -1,0 +1,15 @@
+items:
+  -
+    id: ARCH-001
+    name: Cognito Auth Flow Learning Architecture
+    description: "The repository is organized around parallel HTTP API and REST API implementations, shared Lambda handlers and helper scripts, token-detector extensions, and screenshot-backed lab walkthroughs."
+    evidence:
+      - EVID-001
+      - EVID-002
+  -
+    id: ARCH-002
+    name: Cloud deployment architecture
+    description: "Manual and Terraform-supported AWS deployment across Cognito, API Gateway, Lambda, IAM, CloudWatch, DynamoDB, EventBridge, and WAF resources depending on implementation path."
+    evidence:
+      - EVID-003
+last_updated: "2026-08-06T19:31:53.145946+00:00"

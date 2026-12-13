@@ -1,0 +1,8 @@
+flows:
+  -
+    id: CTRL-001
+    summary: "Runbook-driven deployment configures Cognito, API Gateway, Lambda, IAM, and route authorization."
+  -
+    id: CTRL-002
+    summary: "Validation flow authenticates, extracts tokens, and calls protected Jedi/Sith routes."
+last_updated: "2026-08-06T19:31:53.145946+00:00"

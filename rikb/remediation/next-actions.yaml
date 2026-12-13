@@ -1,0 +1,12 @@
+-
+  id: NEXT-001
+  action: "Review tracked/generated artifacts such as zips, .DS_Store files, tfstate, tfvars, and plan files before the next release."
+  priority: 1
+-
+  id: NEXT-002
+  action: "Create a validation inventory that lists exact commands for HTTP API, REST API, token detector, and Terraform checks."
+  priority: 2
+-
+  id: NEXT-003
+  action: Keep root README navigation synchronized with implementation-specific runbooks and teardown docs.
+  priority: 3

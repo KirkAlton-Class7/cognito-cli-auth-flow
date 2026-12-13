@@ -1,0 +1,132 @@
+-
+  id: DIR-001
+  path: HTTPS
+  category: repository_area
+-
+  id: DIR-002
+  path: HTTPS/docs
+  category: documentation
+-
+  id: DIR-003
+  path: HTTPS/labs
+  category: learning_path
+-
+  id: DIR-004
+  path: HTTPS/labs/cognito-auth-flow-HTTPS
+  category: learning_path
+-
+  id: DIR-005
+  path: HTTPS/labs/cognito-auth-flow-HTTPS/lab-docs
+  category: learning_path
+-
+  id: DIR-006
+  path: REST
+  category: repository_area
+-
+  id: DIR-007
+  path: REST/docs
+  category: documentation
+-
+  id: DIR-008
+  path: REST/labs
+  category: learning_path
+-
+  id: DIR-009
+  path: REST/labs/cognito-auth-flow-REST
+  category: learning_path
+-
+  id: DIR-010
+  path: REST/labs/cognito-auth-flow-REST/lab-docs
+  category: learning_path
+-
+  id: DIR-011
+  path: REST/labs/cognito-auth-flow-REST/lab-docs/terraform
+  category: infrastructure
+-
+  id: DIR-012
+  path: REST/labs/cognito-auth-flow-REST/lab-docs/terraform/docs
+  category: documentation
+-
+  id: DIR-013
+  path: REST/labs/cognito-auth-flow-REST/lab-docs/terraform/lambda-code
+  category: infrastructure
+-
+  id: DIR-014
+  path: REST/labs/cognito-auth-flow-REST/lab-docs/terraform/scripts
+  category: infrastructure
+-
+  id: DIR-015
+  path: REST/terraform
+  category: infrastructure
+-
+  id: DIR-016
+  path: REST/terraform/docs
+  category: documentation
+-
+  id: DIR-017
+  path: REST/terraform/lambda-code
+  category: infrastructure
+-
+  id: DIR-018
+  path: REST/terraform/scripts
+  category: infrastructure
+-
+  id: DIR-019
+  path: assets
+  category: asset
+-
+  id: DIR-020
+  path: assets/images
+  category: asset
+-
+  id: DIR-021
+  path: assets/unused
+  category: asset
+-
+  id: DIR-022
+  path: deploy-token-detector
+  category: repository_area
+-
+  id: DIR-023
+  path: deploy-token-detector/docs
+  category: documentation
+-
+  id: DIR-024
+  path: deploy-token-detector/labs
+  category: learning_path
+-
+  id: DIR-025
+  path: deploy-token-detector/labs/token-detector
+  category: learning_path
+-
+  id: DIR-026
+  path: deploy-token-detector/labs/token-detector/lab-docs
+  category: learning_path
+-
+  id: DIR-027
+  path: deploy-token-detector/labs/token-detector/quick-deployment
+  category: learning_path
+-
+  id: DIR-028
+  path: deploy-token-detector/labs/token-detector/sandbox
+  category: learning_path
+-
+  id: DIR-029
+  path: deploy-token-detector/lambda-code
+  category: source_or_script
+-
+  id: DIR-030
+  path: deploy-token-detector/scripts
+  category: source_or_script
+-
+  id: DIR-031
+  path: shared
+  category: repository_area
+-
+  id: DIR-032
+  path: shared/lambda-code
+  category: source_or_script
+-
+  id: DIR-033
+  path: shared/scripts
+  category: source_or_script

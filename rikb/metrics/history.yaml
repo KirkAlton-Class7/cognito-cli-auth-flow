@@ -1,0 +1,10 @@
+events:
+  -
+    date: "2026-08-06T19:31:53.145946+00:00"
+    event: bootstrap RIKB analysis completed.
+    commit: db94891e9849ee77882388ca74f2db5bb6b33fc6
+  - date: "2026-12-13T18:50:17Z"
+    execution_id: RIKB-LEGACY-RECONCILIATION-20261213T185017Z
+    event: Reviewed the August knowledge records and installed Golden RIKB.
+    commit: db94891e9849ee77882388ca74f2db5bb6b33fc6
+    evidence: snapshots/2026_12_13/legacy-reconciliation-185017Z/evidence.json

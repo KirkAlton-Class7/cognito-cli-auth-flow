@@ -1,0 +1,18 @@
+-
+  id: TRUST-001
+  name: Developer workstation to AWS APIs
+  description: Helper scripts and Terraform run locally and call AWS APIs using configured credentials.
+  evidence:
+    - EVID-001
+-
+  id: TRUST-002
+  name: Cognito token boundary
+  description: Cognito issues tokens that API Gateway validates before invoking protected route handlers.
+  evidence:
+    - EVID-001
+-
+  id: TRUST-003
+  name: API Gateway to Lambda integration
+  description: API Gateway authorizers gate access before routing requests to Lambda functions.
+  evidence:
+    - EVID-001

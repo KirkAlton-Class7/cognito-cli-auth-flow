@@ -1,0 +1,1704 @@
+-
+  id: FILE-001
+  path: .DS_Store
+  extension: .DS_Store
+  size_bytes: 18436
+  category: other
+-
+  id: FILE-002
+  path: .gitignore
+  extension: .gitignore
+  size_bytes: 3942
+  category: other
+-
+  id: FILE-003
+  path: HTTPS/.DS_Store
+  extension: .DS_Store
+  size_bytes: 6148
+  category: other
+-
+  id: FILE-004
+  path: HTTPS/README.md
+  extension: .md
+  size_bytes: 3113
+  category: documentation
+-
+  id: FILE-005
+  path: HTTPS/docs/RUNBOOK-CLI.md
+  extension: .md
+  size_bytes: 46773
+  category: documentation
+-
+  id: FILE-006
+  path: HTTPS/docs/RUNBOOK-CONSOLE.md
+  extension: .md
+  size_bytes: 55358
+  category: documentation
+-
+  id: FILE-007
+  path: HTTPS/docs/TEARDOWN_HTTPS.md
+  extension: .md
+  size_bytes: 10523
+  category: documentation
+-
+  id: FILE-008
+  path: HTTPS/docs/architecture.md
+  extension: .md
+  size_bytes: 1015
+  category: documentation
+-
+  id: FILE-009
+  path: HTTPS/env.example
+  extension: .example
+  size_bytes: 3588
+  category: configuration
+-
+  id: FILE-010
+  path: HTTPS/labs/.DS_Store
+  extension: .DS_Store
+  size_bytes: 6148
+  category: other
+-
+  id: FILE-011
+  path: HTTPS/labs/cognito-auth-flow-HTTPS/.DS_Store
+  extension: .DS_Store
+  size_bytes: 8196
+  category: other
+-
+  id: FILE-012
+  path: HTTPS/labs/cognito-auth-flow-HTTPS/LAB-README.md
+  extension: .md
+  size_bytes: 6020
+  category: documentation
+-
+  id: FILE-013
+  path: HTTPS/labs/cognito-auth-flow-HTTPS/env.example
+  extension: .example
+  size_bytes: 3588
+  category: configuration
+-
+  id: FILE-014
+  path: HTTPS/labs/cognito-auth-flow-HTTPS/lab-docs/LAB-CLI.md
+  extension: .md
+  size_bytes: 51542
+  category: documentation
+-
+  id: FILE-015
+  path: HTTPS/labs/cognito-auth-flow-HTTPS/lab-docs/LAB-CONSOLE.md
+  extension: .md
+  size_bytes: 60749
+  category: documentation
+-
+  id: FILE-016
+  path: HTTPS/labs/cognito-auth-flow-HTTPS/lab-docs/TEARDOWN_HTTPS.md
+  extension: .md
+  size_bytes: 10571
+  category: documentation
+-
+  id: FILE-017
+  path: README.md
+  extension: .md
+  size_bytes: 6088
+  category: documentation
+-
+  id: FILE-018
+  path: REST/.DS_Store
+  extension: .DS_Store
+  size_bytes: 14340
+  category: other
+-
+  id: FILE-019
+  path: REST/README.md
+  extension: .md
+  size_bytes: 3166
+  category: documentation
+-
+  id: FILE-020
+  path: REST/architecture.md
+  extension: .md
+  size_bytes: 1205
+  category: documentation
+-
+  id: FILE-021
+  path: REST/docs/.DS_Store
+  extension: .DS_Store
+  size_bytes: 10244
+  category: documentation
+-
+  id: FILE-022
+  path: REST/docs/RUNBOOK-CLI.md
+  extension: .md
+  size_bytes: 45016
+  category: documentation
+-
+  id: FILE-023
+  path: REST/docs/RUNBOOK-CONSOLE.md
+  extension: .md
+  size_bytes: 51551
+  category: documentation
+-
+  id: FILE-024
+  path: REST/docs/TEARDOWN_REST.md
+  extension: .md
+  size_bytes: 10439
+  category: documentation
+-
+  id: FILE-025
+  path: REST/env.example
+  extension: .example
+  size_bytes: 3636
+  category: configuration
+-
+  id: FILE-026
+  path: REST/labs/.DS_Store
+  extension: .DS_Store
+  size_bytes: 10244
+  category: other
+-
+  id: FILE-027
+  path: REST/labs/cognito-auth-flow-REST/.DS_Store
+  extension: .DS_Store
+  size_bytes: 8196
+  category: other
+-
+  id: FILE-028
+  path: REST/labs/cognito-auth-flow-REST/LAB-README.md
+  extension: .md
+  size_bytes: 6151
+  category: documentation
+-
+  id: FILE-029
+  path: REST/labs/cognito-auth-flow-REST/env.example
+  extension: .example
+  size_bytes: 3636
+  category: configuration
+-
+  id: FILE-030
+  path: REST/labs/cognito-auth-flow-REST/lab-docs/.DS_Store
+  extension: .DS_Store
+  size_bytes: 8196
+  category: other
+-
+  id: FILE-031
+  path: REST/labs/cognito-auth-flow-REST/lab-docs/LAB-CLI.md
+  extension: .md
+  size_bytes: 50398
+  category: documentation
+-
+  id: FILE-032
+  path: REST/labs/cognito-auth-flow-REST/lab-docs/LAB-CONSOLE.md
+  extension: .md
+  size_bytes: 60216
+  category: documentation
+-
+  id: FILE-033
+  path: REST/labs/cognito-auth-flow-REST/lab-docs/TEARDOWN_REST.md
+  extension: .md
+  size_bytes: 10485
+  category: documentation
+-
+  id: FILE-034
+  path: REST/labs/cognito-auth-flow-REST/lab-docs/terraform/.DS_Store
+  extension: .DS_Store
+  size_bytes: 14340
+  category: infrastructure
+-
+  id: FILE-035
+  path: REST/labs/cognito-auth-flow-REST/lab-docs/terraform/.gitignore
+  extension: .gitignore
+  size_bytes: 128
+  category: infrastructure
+-
+  id: FILE-036
+  path: REST/labs/cognito-auth-flow-REST/lab-docs/terraform/.terraform.lock.hcl
+  extension: .hcl
+  size_bytes: 3712
+  category: infrastructure
+-
+  id: FILE-037
+  path: REST/labs/cognito-auth-flow-REST/lab-docs/terraform/.tflint.hcl
+  extension: .hcl
+  size_bytes: 478
+  category: infrastructure
+-
+  id: FILE-038
+  path: REST/labs/cognito-auth-flow-REST/lab-docs/terraform/.tflint.hcl.template
+  extension: .template
+  size_bytes: 4190
+  category: infrastructure
+-
+  id: FILE-039
+  path: REST/labs/cognito-auth-flow-REST/lab-docs/terraform/00-providers.tf
+  extension: .tf
+  size_bytes: 1192
+  category: infrastructure
+-
+  id: FILE-040
+  path: REST/labs/cognito-auth-flow-REST/lab-docs/terraform/01-backend.tf
+  extension: .tf
+  size_bytes: 1234
+  category: infrastructure
+-
+  id: FILE-041
+  path: REST/labs/cognito-auth-flow-REST/lab-docs/terraform/02-naming-helpers.tf
+  extension: .tf
+  size_bytes: 360
+  category: infrastructure
+-
+  id: FILE-042
+  path: REST/labs/cognito-auth-flow-REST/lab-docs/terraform/03-aws-helpers.tf
+  extension: .tf
+  size_bytes: 283
+  category: infrastructure
+-
+  id: FILE-043
+  path: REST/labs/cognito-auth-flow-REST/lab-docs/terraform/04-iam-policies.tf
+  extension: .tf
+  size_bytes: 3344
+  category: infrastructure
+-
+  id: FILE-044
+  path: REST/labs/cognito-auth-flow-REST/lab-docs/terraform/05-iam-roles.tf
+  extension: .tf
+  size_bytes: 6399
+  category: infrastructure
+-
+  id: FILE-045
+  path: REST/labs/cognito-auth-flow-REST/lab-docs/terraform/06-cognito.tf
+  extension: .tf
+  size_bytes: 6163
+  category: infrastructure
+-
+  id: FILE-046
+  path: REST/labs/cognito-auth-flow-REST/lab-docs/terraform/07-api-gateway.tf
+  extension: .tf
+  size_bytes: 8856
+  category: infrastructure
+-
+  id: FILE-047
+  path: REST/labs/cognito-auth-flow-REST/lab-docs/terraform/08-dynamodb.tf
+  extension: .tf
+  size_bytes: 1116
+  category: infrastructure
+-
+  id: FILE-048
+  path: REST/labs/cognito-auth-flow-REST/lab-docs/terraform/09-lambda.tf
+  extension: .tf
+  size_bytes: 5395
+  category: infrastructure
+-
+  id: FILE-049
+  path: REST/labs/cognito-auth-flow-REST/lab-docs/terraform/10-eventbridge.tf
+  extension: .tf
+  size_bytes: 1967
+  category: infrastructure
+-
+  id: FILE-050
+  path: REST/labs/cognito-auth-flow-REST/lab-docs/terraform/11-monitoring.tf
+  extension: .tf
+  size_bytes: 5382
+  category: infrastructure
+-
+  id: FILE-051
+  path: REST/labs/cognito-auth-flow-REST/lab-docs/terraform/12-waf.tf
+  extension: .tf
+  size_bytes: 4911
+  category: infrastructure
+-
+  id: FILE-052
+  path: REST/labs/cognito-auth-flow-REST/lab-docs/terraform/README.md
+  extension: .md
+  size_bytes: 9900
+  category: documentation
+-
+  id: FILE-053
+  path: private-local-artifact-FILE-053
+  extension: .tfvars
+  size_bytes: 387
+  category: infrastructure
+-
+  id: FILE-054
+  path: REST/labs/cognito-auth-flow-REST/lab-docs/terraform/docs/FILE-STUDY-GUIDE.md
+  extension: .md
+  size_bytes: 10256
+  category: documentation
+-
+  id: FILE-055
+  path: REST/labs/cognito-auth-flow-REST/lab-docs/terraform/docs/REFERENCES.md
+  extension: .md
+  size_bytes: 10650
+  category: documentation
+-
+  id: FILE-056
+  path: REST/labs/cognito-auth-flow-REST/lab-docs/terraform/docs/RESOURCE-STUDY-GUIDE.md
+  extension: .md
+  size_bytes: 18484
+  category: documentation
+-
+  id: FILE-057
+  path: REST/labs/cognito-auth-flow-REST/lab-docs/terraform/docs/STYLE-ANALYSIS.md
+  extension: .md
+  size_bytes: 4840
+  category: documentation
+-
+  id: FILE-058
+  path: REST/labs/cognito-auth-flow-REST/lab-docs/terraform/docs/TROUBLESHOOTING.md
+  extension: .md
+  size_bytes: 4636
+  category: documentation
+-
+  id: FILE-059
+  path: REST/labs/cognito-auth-flow-REST/lab-docs/terraform/lambda-code/imposter_syndrome_defense.py
+  extension: .py
+  size_bytes: 3278
+  category: infrastructure
+-
+  id: FILE-060
+  path: REST/labs/cognito-auth-flow-REST/lab-docs/terraform/lambda-code/jedi_python.py
+  extension: .py
+  size_bytes: 2529
+  category: infrastructure
+-
+  id: FILE-061
+  path: REST/labs/cognito-auth-flow-REST/lab-docs/terraform/lambda-code/jedi_python.zip
+  extension: .zip
+  size_bytes: 1053
+  category: infrastructure
+-
+  id: FILE-062
+  path: REST/labs/cognito-auth-flow-REST/lab-docs/terraform/lambda-code/sith_node.js
+  extension: .js
+  size_bytes: 2339
+  category: infrastructure
+-
+  id: FILE-063
+  path: REST/labs/cognito-auth-flow-REST/lab-docs/terraform/lambda-code/sith_node.zip
+  extension: .zip
+  size_bytes: 1113
+  category: infrastructure
+-
+  id: FILE-064
+  path: REST/labs/cognito-auth-flow-REST/lab-docs/terraform/lambda-code/unused_token_detector.py
+  extension: .py
+  size_bytes: 2661
+  category: infrastructure
+-
+  id: FILE-065
+  path: REST/labs/cognito-auth-flow-REST/lab-docs/terraform/lambda-code/unused_token_detector.zip
+  extension: .zip
+  size_bytes: 1098
+  category: infrastructure
+-
+  id: FILE-066
+  path: REST/labs/cognito-auth-flow-REST/lab-docs/terraform/lambda-code/waf_log_processor.py
+  extension: .py
+  size_bytes: 5635
+  category: infrastructure
+-
+  id: FILE-067
+  path: REST/labs/cognito-auth-flow-REST/lab-docs/terraform/lambda-code/waf_log_processor.zip
+  extension: .zip
+  size_bytes: 1899
+  category: infrastructure
+-
+  id: FILE-068
+  path: REST/labs/cognito-auth-flow-REST/lab-docs/terraform/locals.tf
+  extension: .tf
+  size_bytes: 1450
+  category: infrastructure
+-
+  id: FILE-069
+  path: REST/labs/cognito-auth-flow-REST/lab-docs/terraform/outputs.tf
+  extension: .tf
+  size_bytes: 3038
+  category: infrastructure
+-
+  id: FILE-070
+  path: REST/labs/cognito-auth-flow-REST/lab-docs/terraform/scripts/.DS_Store
+  extension: .DS_Store
+  size_bytes: 6148
+  category: infrastructure
+-
+  id: FILE-071
+  path: REST/labs/cognito-auth-flow-REST/lab-docs/terraform/scripts/bedrock_analyzer.py
+  extension: .py
+  size_bytes: 5755
+  category: infrastructure
+-
+  id: FILE-072
+  path: REST/labs/cognito-auth-flow-REST/lab-docs/terraform/scripts/get_token.py
+  extension: .py
+  size_bytes: 2992
+  category: infrastructure
+-
+  id: FILE-073
+  path: REST/labs/cognito-auth-flow-REST/lab-docs/terraform/scripts/imposter_syndrome_defense.py
+  extension: .py
+  size_bytes: 3278
+  category: infrastructure
+-
+  id: FILE-074
+  path: private-local-artifact-FILE-074
+  extension: .tfstate
+  size_bytes: 533
+  category: infrastructure
+-
+  id: FILE-075
+  path: private-local-artifact-FILE-075
+  extension: .backup
+  size_bytes: 190211
+  category: infrastructure
+-
+  id: FILE-076
+  path: REST/labs/cognito-auth-flow-REST/lab-docs/terraform/terraform.tfvars.example
+  extension: .example
+  size_bytes: 492
+  category: infrastructure
+-
+  id: FILE-077
+  path: REST/labs/cognito-auth-flow-REST/lab-docs/terraform/tfplan
+  extension: tfplan
+  size_bytes: 70921
+  category: infrastructure
+-
+  id: FILE-078
+  path: REST/labs/cognito-auth-flow-REST/lab-docs/terraform/tfplan-destroy
+  extension: tfplan-destroy
+  size_bytes: 71623
+  category: infrastructure
+-
+  id: FILE-079
+  path: REST/labs/cognito-auth-flow-REST/lab-docs/terraform/variables.tf
+  extension: .tf
+  size_bytes: 3611
+  category: infrastructure
+-
+  id: FILE-080
+  path: REST/terraform/.DS_Store
+  extension: .DS_Store
+  size_bytes: 14340
+  category: infrastructure
+-
+  id: FILE-081
+  path: REST/terraform/.gitignore
+  extension: .gitignore
+  size_bytes: 128
+  category: infrastructure
+-
+  id: FILE-082
+  path: REST/terraform/.terraform.lock.hcl
+  extension: .hcl
+  size_bytes: 3712
+  category: infrastructure
+-
+  id: FILE-083
+  path: REST/terraform/.tflint.hcl
+  extension: .hcl
+  size_bytes: 478
+  category: infrastructure
+-
+  id: FILE-084
+  path: REST/terraform/.tflint.hcl.template
+  extension: .template
+  size_bytes: 4190
+  category: infrastructure
+-
+  id: FILE-085
+  path: REST/terraform/00-providers.tf
+  extension: .tf
+  size_bytes: 1192
+  category: infrastructure
+-
+  id: FILE-086
+  path: REST/terraform/01-backend.tf
+  extension: .tf
+  size_bytes: 1234
+  category: infrastructure
+-
+  id: FILE-087
+  path: REST/terraform/02-naming-helpers.tf
+  extension: .tf
+  size_bytes: 360
+  category: infrastructure
+-
+  id: FILE-088
+  path: REST/terraform/03-aws-helpers.tf
+  extension: .tf
+  size_bytes: 283
+  category: infrastructure
+-
+  id: FILE-089
+  path: REST/terraform/04-iam-policies.tf
+  extension: .tf
+  size_bytes: 3344
+  category: infrastructure
+-
+  id: FILE-090
+  path: REST/terraform/05-iam-roles.tf
+  extension: .tf
+  size_bytes: 6399
+  category: infrastructure
+-
+  id: FILE-091
+  path: REST/terraform/06-cognito.tf
+  extension: .tf
+  size_bytes: 6163
+  category: infrastructure
+-
+  id: FILE-092
+  path: REST/terraform/07-api-gateway.tf
+  extension: .tf
+  size_bytes: 8856
+  category: infrastructure
+-
+  id: FILE-093
+  path: REST/terraform/08-dynamodb.tf
+  extension: .tf
+  size_bytes: 1116
+  category: infrastructure
+-
+  id: FILE-094
+  path: REST/terraform/09-lambda.tf
+  extension: .tf
+  size_bytes: 5395
+  category: infrastructure
+-
+  id: FILE-095
+  path: REST/terraform/10-eventbridge.tf
+  extension: .tf
+  size_bytes: 1967
+  category: infrastructure
+-
+  id: FILE-096
+  path: REST/terraform/11-monitoring.tf
+  extension: .tf
+  size_bytes: 5382
+  category: infrastructure
+-
+  id: FILE-097
+  path: REST/terraform/12-waf.tf
+  extension: .tf
+  size_bytes: 4911
+  category: infrastructure
+-
+  id: FILE-098
+  path: REST/terraform/README.md
+  extension: .md
+  size_bytes: 9900
+  category: documentation
+-
+  id: FILE-099
+  path: private-local-artifact-FILE-099
+  extension: .tfvars
+  size_bytes: 387
+  category: infrastructure
+-
+  id: FILE-100
+  path: REST/terraform/docs/FILE-STUDY-GUIDE.md
+  extension: .md
+  size_bytes: 10256
+  category: documentation
+-
+  id: FILE-101
+  path: REST/terraform/docs/REFERENCES.md
+  extension: .md
+  size_bytes: 10650
+  category: documentation
+-
+  id: FILE-102
+  path: REST/terraform/docs/RESOURCE-STUDY-GUIDE.md
+  extension: .md
+  size_bytes: 18484
+  category: documentation
+-
+  id: FILE-103
+  path: REST/terraform/docs/STYLE-ANALYSIS.md
+  extension: .md
+  size_bytes: 4840
+  category: documentation
+-
+  id: FILE-104
+  path: REST/terraform/docs/TROUBLESHOOTING.md
+  extension: .md
+  size_bytes: 4636
+  category: documentation
+-
+  id: FILE-105
+  path: REST/terraform/lambda-code/imposter_syndrome_defense.py
+  extension: .py
+  size_bytes: 3278
+  category: infrastructure
+-
+  id: FILE-106
+  path: REST/terraform/lambda-code/jedi_python.py
+  extension: .py
+  size_bytes: 2529
+  category: infrastructure
+-
+  id: FILE-107
+  path: REST/terraform/lambda-code/jedi_python.zip
+  extension: .zip
+  size_bytes: 1053
+  category: infrastructure
+-
+  id: FILE-108
+  path: REST/terraform/lambda-code/sith_node.js
+  extension: .js
+  size_bytes: 2339
+  category: infrastructure
+-
+  id: FILE-109
+  path: REST/terraform/lambda-code/sith_node.zip
+  extension: .zip
+  size_bytes: 1113
+  category: infrastructure
+-
+  id: FILE-110
+  path: REST/terraform/lambda-code/unused_token_detector.py
+  extension: .py
+  size_bytes: 2661
+  category: infrastructure
+-
+  id: FILE-111
+  path: REST/terraform/lambda-code/unused_token_detector.zip
+  extension: .zip
+  size_bytes: 1098
+  category: infrastructure
+-
+  id: FILE-112
+  path: REST/terraform/lambda-code/waf_log_processor.py
+  extension: .py
+  size_bytes: 5635
+  category: infrastructure
+-
+  id: FILE-113
+  path: REST/terraform/lambda-code/waf_log_processor.zip
+  extension: .zip
+  size_bytes: 1899
+  category: infrastructure
+-
+  id: FILE-114
+  path: REST/terraform/locals.tf
+  extension: .tf
+  size_bytes: 1450
+  category: infrastructure
+-
+  id: FILE-115
+  path: REST/terraform/outputs.tf
+  extension: .tf
+  size_bytes: 3038
+  category: infrastructure
+-
+  id: FILE-116
+  path: REST/terraform/scripts/.DS_Store
+  extension: .DS_Store
+  size_bytes: 6148
+  category: infrastructure
+-
+  id: FILE-117
+  path: REST/terraform/scripts/bedrock_analyzer.py
+  extension: .py
+  size_bytes: 5755
+  category: infrastructure
+-
+  id: FILE-118
+  path: REST/terraform/scripts/get_token.py
+  extension: .py
+  size_bytes: 2992
+  category: infrastructure
+-
+  id: FILE-119
+  path: REST/terraform/scripts/imposter_syndrome_defense.py
+  extension: .py
+  size_bytes: 3278
+  category: infrastructure
+-
+  id: FILE-120
+  path: private-local-artifact-FILE-120
+  extension: .tfstate
+  size_bytes: 533
+  category: infrastructure
+-
+  id: FILE-121
+  path: private-local-artifact-FILE-121
+  extension: .backup
+  size_bytes: 190211
+  category: infrastructure
+-
+  id: FILE-122
+  path: REST/terraform/terraform.tfvars.example
+  extension: .example
+  size_bytes: 492
+  category: infrastructure
+-
+  id: FILE-123
+  path: REST/terraform/tfplan
+  extension: tfplan
+  size_bytes: 70921
+  category: infrastructure
+-
+  id: FILE-124
+  path: REST/terraform/tfplan-destroy
+  extension: tfplan-destroy
+  size_bytes: 71623
+  category: infrastructure
+-
+  id: FILE-125
+  path: REST/terraform/variables.tf
+  extension: .tf
+  size_bytes: 3611
+  category: infrastructure
+-
+  id: FILE-126
+  path: assets/.DS_Store
+  extension: .DS_Store
+  size_bytes: 10244
+  category: other
+-
+  id: FILE-127
+  path: assets/images/001-select-create-stage.png
+  extension: .png
+  size_bytes: 383930
+  category: asset
+-
+  id: FILE-128
+  path: assets/images/002-cli-client-created.png
+  extension: .png
+  size_bytes: 714028
+  category: asset
+-
+  id: FILE-129
+  path: assets/images/003-helper-curl-examples.png
+  extension: .png
+  size_bytes: 1941479
+  category: asset
+-
+  id: FILE-130
+  path: assets/images/004-get-cli-client-id.png
+  extension: .png
+  size_bytes: 632576
+  category: asset
+-
+  id: FILE-131
+  path: assets/images/005-lambda-role-policy-selection.png
+  extension: .png
+  size_bytes: 747361
+  category: asset
+-
+  id: FILE-132
+  path: assets/images/006-validate-authorizer.png
+  extension: .png
+  size_bytes: 787454
+  category: asset
+-
+  id: FILE-133
+  path: assets/images/007-rename-python-lambda-file.png
+  extension: .png
+  size_bytes: 564916
+  category: asset
+-
+  id: FILE-134
+  path: assets/images/008-easier-token-output.png
+  extension: .png
+  size_bytes: 2120029
+  category: asset
+-
+  id: FILE-135
+  path: assets/images/009-protected-jedi-200-response.png
+  extension: .png
+  size_bytes: 1707179
+  category: asset
+-
+  id: FILE-136
+  path: assets/images/010-click-deploy-api.png
+  extension: .png
+  size_bytes: 504673
+  category: asset
+-
+  id: FILE-137
+  path: assets/images/011-app-client-sign-in.png
+  extension: .png
+  size_bytes: 1410289
+  category: asset
+-
+  id: FILE-138
+  path: assets/images/012-helper-access-token-api-test.png
+  extension: .png
+  size_bytes: 2174008
+  category: asset
+-
+  id: FILE-139
+  path: assets/images/013-select-rename-user-pool.png
+  extension: .png
+  size_bytes: 776866
+  category: asset
+-
+  id: FILE-140
+  path: assets/images/014-new-password-challenge.png
+  extension: .png
+  size_bytes: 1899694
+  category: asset
+-
+  id: FILE-141
+  path: assets/images/015-unprotected-api-tests.png
+  extension: .png
+  size_bytes: 1483889
+  category: asset
+-
+  id: FILE-142
+  path: assets/images/016-login-style-created.png
+  extension: .png
+  size_bytes: 965222
+  category: asset
+-
+  id: FILE-143
+  path: assets/images/017-rename-user-pool.png
+  extension: .png
+  size_bytes: 780755
+  category: asset
+-
+  id: FILE-144
+  path: assets/images/018-associate-software-token.png
+  extension: .png
+  size_bytes: 1777745
+  category: asset
+-
+  id: FILE-145
+  path: assets/images/019-upload-success-tab-closed.png
+  extension: .png
+  size_bytes: 435588
+  category: asset
+-
+  id: FILE-146
+  path: assets/images/020-edit-mfa-settings.png
+  extension: .png
+  size_bytes: 588664
+  category: asset
+-
+  id: FILE-147
+  path: assets/images/021-mfa-authentication-result.png
+  extension: .png
+  size_bytes: 3462332
+  category: asset
+-
+  id: FILE-148
+  path: assets/images/022-select-create-method.png
+  extension: .png
+  size_bytes: 461929
+  category: asset
+-
+  id: FILE-149
+  path: assets/images/023-sith-node-invoke-success.png
+  extension: .png
+  size_bytes: 799751
+  category: asset
+-
+  id: FILE-150
+  path: assets/images/024-set-up-authenticator-app.png
+  extension: .png
+  size_bytes: 2276265
+  category: asset
+-
+  id: FILE-151
+  path: assets/images/025-export-authorizer-id.png
+  extension: .png
+  size_bytes: 377693
+  category: asset
+-
+  id: FILE-152
+  path: assets/images/026-cli-client-auth-flow.png
+  extension: .png
+  size_bytes: 693867
+  category: asset
+-
+  id: FILE-153
+  path: assets/images/027-jedi-python-invoke-success.png
+  extension: .png
+  size_bytes: 1039210
+  category: asset
+-
+  id: FILE-154
+  path: assets/images/028-rename-node-lambda-file.png
+  extension: .png
+  size_bytes: 594589
+  category: asset
+-
+  id: FILE-155
+  path: assets/images/029-select-create-app-client.png
+  extension: .png
+  size_bytes: 457673
+  category: asset
+-
+  id: FILE-156
+  path: assets/images/030-cli-client-configuration.png
+  extension: .png
+  size_bytes: 614407
+  category: asset
+-
+  id: FILE-157
+  path: assets/images/031-user-pool-renamed.png
+  extension: .png
+  size_bytes: 793620
+  category: asset
+-
+  id: FILE-158
+  path: assets/images/032-successful-sign-in.png
+  extension: .png
+  size_bytes: 296728
+  category: asset
+-
+  id: FILE-159
+  path: assets/images/033-run-flavor-get-token.png
+  extension: .png
+  size_bytes: 1642613
+  category: asset
+-
+  id: FILE-160
+  path: assets/images/034-lambda-permissions-config.png
+  extension: .png
+  size_bytes: 510543
+  category: asset
+-
+  id: FILE-161
+  path: assets/images/035-clear-stale-lambda-tab.png
+  extension: .png
+  size_bytes: 545284
+  category: asset
+-
+  id: FILE-162
+  path: assets/images/036-create-sith-node-lambda.png
+  extension: .png
+  size_bytes: 555467
+  category: asset
+-
+  id: FILE-163
+  path: assets/images/037-lambda-role-policy-summary.png
+  extension: .png
+  size_bytes: 209696
+  category: asset
+-
+  id: FILE-164
+  path: assets/images/038-select-create-resource.png
+  extension: .png
+  size_bytes: 458103
+  category: asset
+-
+  id: FILE-165
+  path: assets/images/039-login-page-style-error.png
+  extension: .png
+  size_bytes: 275196
+  category: asset
+-
+  id: FILE-166
+  path: assets/images/040-default-client-auth-flow.png
+  extension: .png
+  size_bytes: 698888
+  category: asset
+-
+  id: FILE-167
+  path: assets/images/041-method-request-settings.png
+  extension: .png
+  size_bytes: 379197
+  category: asset
+-
+  id: FILE-168
+  path: assets/images/042-create-public-helper-client.png
+  extension: .png
+  size_bytes: 1192023
+  category: asset
+-
+  id: FILE-169
+  path: assets/images/043-add-stage.png
+  extension: .png
+  size_bytes: 513236
+  category: asset
+-
+  id: FILE-170
+  path: assets/images/044-select-create-user.png
+  extension: .png
+  size_bytes: 543868
+  category: asset
+-
+  id: FILE-171
+  path: assets/images/045-generate-secret-hash.png
+  extension: .png
+  size_bytes: 582312
+  category: asset
+-
+  id: FILE-172
+  path: assets/images/046-update-lambda-zip.png
+  extension: .png
+  size_bytes: 467228
+  category: asset
+-
+  id: FILE-173
+  path: assets/images/047-app-client-change-password.png
+  extension: .png
+  size_bytes: 2121815
+  category: asset
+-
+  id: FILE-174
+  path: assets/images/048-select-edit-cli-client.png
+  extension: .png
+  size_bytes: 634638
+  category: asset
+-
+  id: FILE-175
+  path: assets/images/049-protected-routes-access-token.png
+  extension: .png
+  size_bytes: 2322221
+  category: asset
+-
+  id: FILE-176
+  path: assets/images/050-access-token-claims.png
+  extension: .png
+  size_bytes: 949907
+  category: asset
+-
+  id: FILE-177
+  path: assets/images/051-select-edit-default-client.png
+  extension: .png
+  size_bytes: 625004
+  category: asset
+-
+  id: FILE-178
+  path: assets/images/052-validate-cli-client-json.png
+  extension: .png
+  size_bytes: 1406390
+  category: asset
+-
+  id: FILE-179
+  path: assets/images/053-select-create-authorizer.png
+  extension: .png
+  size_bytes: 406091
+  category: asset
+-
+  id: FILE-180
+  path: assets/images/054-test-api-before-authorizer.png
+  extension: .png
+  size_bytes: 1138660
+  category: asset
+-
+  id: FILE-181
+  path: assets/images/055-initial-totp-mfa-attempt.png
+  extension: .png
+  size_bytes: 1347978
+  category: asset
+-
+  id: FILE-182
+  path: assets/images/056-jedi-python-lambda-test.png
+  extension: .png
+  size_bytes: 842157
+  category: asset
+-
+  id: FILE-183
+  path: assets/images/057-authorizer-details.png
+  extension: .png
+  size_bytes: 394262
+  category: asset
+-
+  id: FILE-184
+  path: assets/images/058-select-execution-role.png
+  extension: .png
+  size_bytes: 532176
+  category: asset
+-
+  id: FILE-185
+  path: assets/images/059-user-pool-created.png
+  extension: .png
+  size_bytes: 544169
+  category: asset
+-
+  id: FILE-186
+  path: assets/images/060-upload-success-stale-tab-error.png
+  extension: .png
+  size_bytes: 414344
+  category: asset
+-
+  id: FILE-187
+  path: assets/images/061-direct-flow-mfa-shortcut.png
+  extension: .png
+  size_bytes: 2252196
+  category: asset
+-
+  id: FILE-188
+  path: assets/images/062-select-login-style-app-client.png
+  extension: .png
+  size_bytes: 411217
+  category: asset
+-
+  id: FILE-189
+  path: assets/images/063-method-authorizer-updated.png
+  extension: .png
+  size_bytes: 623642
+  category: asset
+-
+  id: FILE-190
+  path: assets/images/064-install-helper-dependencies.png
+  extension: .png
+  size_bytes: 1874436
+  category: asset
+-
+  id: FILE-191
+  path: assets/images/065-api-deployment-success.png
+  extension: .png
+  size_bytes: 590457
+  category: asset
+-
+  id: FILE-192
+  path: assets/images/066-select-edit-mfa.png
+  extension: .png
+  size_bytes: 595004
+  category: asset
+-
+  id: FILE-193
+  path: assets/images/067-jedi-resource-created.png
+  extension: .png
+  size_bytes: 517529
+  category: asset
+-
+  id: FILE-194
+  path: assets/images/068-user-pool-configuration.png
+  extension: .png
+  size_bytes: 555429
+  category: asset
+-
+  id: FILE-195
+  path: assets/images/069-select-edit-method-request.png
+  extension: .png
+  size_bytes: 537443
+  category: asset
+-
+  id: FILE-196
+  path: assets/images/070-user-information.png
+  extension: .png
+  size_bytes: 504302
+  category: asset
+-
+  id: FILE-197
+  path: assets/images/071-view-app-client-login-page.png
+  extension: .png
+  size_bytes: 646083
+  category: asset
+-
+  id: FILE-198
+  path: assets/images/072-select-lambda-integration.png
+  extension: .png
+  size_bytes: 663376
+  category: asset
+-
+  id: FILE-199
+  path: assets/images/073-edit-lambda-role.png
+  extension: .png
+  size_bytes: 470664
+  category: asset
+-
+  id: FILE-200
+  path: assets/images/074-user-pool-application-type.png
+  extension: .png
+  size_bytes: 608921
+  category: asset
+-
+  id: FILE-201
+  path: assets/images/075-select-challenge-password.png
+  extension: .png
+  size_bytes: 1681363
+  category: asset
+-
+  id: FILE-202
+  path: assets/images/076-authorizer-created.png
+  extension: .png
+  size_bytes: 441210
+  category: asset
+-
+  id: FILE-203
+  path: assets/images/077-right-click-lambda-file.png
+  extension: .png
+  size_bytes: 654115
+  category: asset
+-
+  id: FILE-204
+  path: assets/images/078-select-create-user-pool.png
+  extension: .png
+  size_bytes: 282087
+  category: asset
+-
+  id: FILE-205
+  path: assets/images/079-export-secret-hash.png
+  extension: .png
+  size_bytes: 639604
+  category: asset
+-
+  id: FILE-206
+  path: assets/images/080-software-token-mfa-response.png
+  extension: .png
+  size_bytes: 3486091
+  category: asset
+-
+  id: FILE-207
+  path: assets/images/081-create-jedi-resource.png
+  extension: .png
+  size_bytes: 345056
+  category: asset
+-
+  id: FILE-208
+  path: assets/images/082-lambda-execution-role-name.png
+  extension: .png
+  size_bytes: 489257
+  category: asset
+-
+  id: FILE-209
+  path: assets/images/083-redeploy-api-authorizer.png
+  extension: .png
+  size_bytes: 544781
+  category: asset
+-
+  id: FILE-210
+  path: assets/images/084-create-jedi-python-lambda.png
+  extension: .png
+  size_bytes: 555496
+  category: asset
+-
+  id: FILE-211
+  path: assets/images/085-select-lambda-zip.png
+  extension: .png
+  size_bytes: 716137
+  category: asset
+-
+  id: FILE-212
+  path: assets/images/086-select-view-login-page.png
+  extension: .png
+  size_bytes: 706243
+  category: asset
+-
+  id: FILE-213
+  path: assets/images/087-app-client-login-page.png
+  extension: .png
+  size_bytes: 1411288
+  category: asset
+-
+  id: FILE-214
+  path: assets/images/088-app-client-sign-in-screen.png
+  extension: .png
+  size_bytes: 1421691
+  category: asset
+-
+  id: FILE-215
+  path: assets/images/089-user-created-console.png
+  extension: .png
+  size_bytes: 586574
+  category: asset
+-
+  id: FILE-216
+  path: assets/images/090-user-pool-id.png
+  extension: .png
+  size_bytes: 718495
+  category: asset
+-
+  id: FILE-217
+  path: assets/images/091-lambda-role-updated.png
+  extension: .png
+  size_bytes: 566136
+  category: asset
+-
+  id: FILE-218
+  path: assets/images/092-authenticator-code-generated.png
+  extension: .png
+  size_bytes: 1351522
+  category: asset
+-
+  id: FILE-219
+  path: assets/images/093-run-easier-get-token.png
+  extension: .png
+  size_bytes: 2398018
+  category: asset
+-
+  id: FILE-220
+  path: assets/images/094-create-method-config.png
+  extension: .png
+  size_bytes: 492348
+  category: asset
+-
+  id: FILE-221
+  path: assets/images/095-package-lambda-zips.png
+  extension: .png
+  size_bytes: 851691
+  category: asset
+-
+  id: FILE-222
+  path: assets/images/096-user-auth-select-challenge.png
+  extension: .png
+  size_bytes: 1806179
+  category: asset
+-
+  id: FILE-223
+  path: assets/images/097-resource-method-confirmation.png
+  extension: .png
+  size_bytes: 505145
+  category: asset
+-
+  id: FILE-224
+  path: assets/images/098-export-returned-tokens.png
+  extension: .png
+  size_bytes: 642840
+  category: asset
+-
+  id: FILE-225
+  path: assets/images/099-api-id-settings.png
+  extension: .png
+  size_bytes: 510655
+  category: asset
+-
+  id: FILE-226
+  path: assets/images/100-session-expired-warning.png
+  extension: .png
+  size_bytes: 1426271
+  category: asset
+-
+  id: FILE-227
+  path: assets/images/101-default-client-edited.png
+  extension: .png
+  size_bytes: 705907
+  category: asset
+-
+  id: FILE-228
+  path: assets/images/102-user-pool-export-validation.png
+  extension: .png
+  size_bytes: 1065443
+  category: asset
+-
+  id: FILE-229
+  path: assets/images/103-easier-token-helper-output.png
+  extension: .png
+  size_bytes: 2015492
+  category: asset
+-
+  id: FILE-230
+  path: assets/images/104-verify-software-token.png
+  extension: .png
+  size_bytes: 1910901
+  category: asset
+-
+  id: FILE-231
+  path: assets/images/105-authenticator-secret-setup.png
+  extension: .png
+  size_bytes: 1891170
+  category: asset
+-
+  id: FILE-232
+  path: assets/images/106-select-create-login-style.png
+  extension: .png
+  size_bytes: 660495
+  category: asset
+-
+  id: FILE-233
+  path: assets/images/107-method-created.png
+  extension: .png
+  size_bytes: 638871
+  category: asset
+-
+  id: FILE-234
+  path: assets/images/108-cli-client-edited.png
+  extension: .png
+  size_bytes: 720425
+  category: asset
+-
+  id: FILE-235
+  path: assets/images/109-authorizer-no-token-test.png
+  extension: .png
+  size_bytes: 1259555
+  category: asset
+-
+  id: FILE-236
+  path: assets/images/110-validate-function-arns.png
+  extension: .png
+  size_bytes: 845718
+  category: asset
+-
+  id: FILE-237
+  path: assets/unused/001-select-challenge-password-response.png
+  extension: .png
+  size_bytes: 2121867
+  category: asset
+-
+  id: FILE-238
+  path: assets/unused/002-user-auth-select-challenge-response.png
+  extension: .png
+  size_bytes: 1536485
+  category: asset
+-
+  id: FILE-239
+  path: assets/unused/003-select-challenge-password-command.png
+  extension: .png
+  size_bytes: 2132694
+  category: asset
+-
+  id: FILE-240
+  path: assets/unused/004-generate-secret-hash.png
+  extension: .png
+  size_bytes: 216756
+  category: asset
+-
+  id: FILE-241
+  path: assets/unused/005-user-password-auth-mfa-challenge.png
+  extension: .png
+  size_bytes: 1181392
+  category: asset
+-
+  id: FILE-242
+  path: assets/unused/006-user-password-auth-mfa-session.png
+  extension: .png
+  size_bytes: 1266820
+  category: asset
+-
+  id: FILE-243
+  path: assets/unused/007-software-token-mfa-response.png
+  extension: .png
+  size_bytes: 3577712
+  category: asset
+-
+  id: FILE-244
+  path: assets/unused/008-export-jwt-token-value.png
+  extension: .png
+  size_bytes: 2041691
+  category: asset
+-
+  id: FILE-245
+  path: assets/unused/009-user-auth-select-challenge-command.png
+  extension: .png
+  size_bytes: 1145806
+  category: asset
+-
+  id: FILE-246
+  path: assets/unused/010-software-token-mfa-command.png
+  extension: .png
+  size_bytes: 3829283
+  category: asset
+-
+  id: FILE-247
+  path: deploy-token-detector/.DS_Store
+  extension: .DS_Store
+  size_bytes: 18436
+  category: other
+-
+  id: FILE-248
+  path: deploy-token-detector/README.md
+  extension: .md
+  size_bytes: 2570
+  category: documentation
+-
+  id: FILE-249
+  path: deploy-token-detector/docs/TEARDOWN_HTTPS.md
+  extension: .md
+  size_bytes: 11493
+  category: documentation
+-
+  id: FILE-250
+  path: deploy-token-detector/docs/TEARDOWN_REST.md
+  extension: .md
+  size_bytes: 11518
+  category: documentation
+-
+  id: FILE-251
+  path: deploy-token-detector/docs/deploy-token-detector-runbook.md
+  extension: .md
+  size_bytes: 18108
+  category: documentation
+-
+  id: FILE-252
+  path: deploy-token-detector/env.example
+  extension: .example
+  size_bytes: 1800
+  category: configuration
+-
+  id: FILE-253
+  path: deploy-token-detector/labs/.DS_Store
+  extension: .DS_Store
+  size_bytes: 10244
+  category: other
+-
+  id: FILE-254
+  path: deploy-token-detector/labs/token-detector/.DS_Store
+  extension: .DS_Store
+  size_bytes: 14340
+  category: other
+-
+  id: FILE-255
+  path: deploy-token-detector/labs/token-detector/LAB-README.md
+  extension: .md
+  size_bytes: 4340
+  category: documentation
+-
+  id: FILE-256
+  path: deploy-token-detector/labs/token-detector/env.example
+  extension: .example
+  size_bytes: 1799
+  category: configuration
+-
+  id: FILE-257
+  path: deploy-token-detector/labs/token-detector/lab-docs/TEARDOWN_HTTPS.md
+  extension: .md
+  size_bytes: 11382
+  category: documentation
+-
+  id: FILE-258
+  path: deploy-token-detector/labs/token-detector/lab-docs/TEARDOWN_REST.md
+  extension: .md
+  size_bytes: 11407
+  category: documentation
+-
+  id: FILE-259
+  path: deploy-token-detector/labs/token-detector/lab-docs/deploy-token-detector-lab.md
+  extension: .md
+  size_bytes: 25822
+  category: documentation
+-
+  id: FILE-260
+  path: deploy-token-detector/labs/token-detector/quick-deployment/get_token.py
+  extension: .py
+  size_bytes: 8029
+  category: source_or_script
+-
+  id: FILE-261
+  path: deploy-token-detector/labs/token-detector/quick-deployment/jedi_python_token_tracker.py
+  extension: .py
+  size_bytes: 2749
+  category: source_or_script
+-
+  id: FILE-262
+  path: deploy-token-detector/labs/token-detector/quick-deployment/sith_node_token_tracker.js
+  extension: .js
+  size_bytes: 2562
+  category: source_or_script
+-
+  id: FILE-263
+  path: deploy-token-detector/labs/token-detector/quick-deployment/unused_token_detector.py
+  extension: .py
+  size_bytes: 2807
+  category: source_or_script
+-
+  id: FILE-264
+  path: deploy-token-detector/labs/token-detector/sandbox/.DS_Store
+  extension: .DS_Store
+  size_bytes: 8196
+  category: other
+-
+  id: FILE-265
+  path: deploy-token-detector/labs/token-detector/sandbox/get_token.py
+  extension: .py
+  size_bytes: 8028
+  category: source_or_script
+-
+  id: FILE-266
+  path: deploy-token-detector/labs/token-detector/sandbox/jedi_python_token_tracker.py
+  extension: .py
+  size_bytes: 2749
+  category: source_or_script
+-
+  id: FILE-267
+  path: deploy-token-detector/labs/token-detector/sandbox/sandbox-info.md
+  extension: .md
+  size_bytes: 765
+  category: documentation
+-
+  id: FILE-268
+  path: deploy-token-detector/labs/token-detector/sandbox/sith_node_token_tracker.js
+  extension: .js
+  size_bytes: 2562
+  category: source_or_script
+-
+  id: FILE-269
+  path: deploy-token-detector/labs/token-detector/sandbox/unused_token_detector.py
+  extension: .py
+  size_bytes: 2807
+  category: source_or_script
+-
+  id: FILE-270
+  path: deploy-token-detector/lambda-code/jedi_python_token_tracker.py
+  extension: .py
+  size_bytes: 2749
+  category: source_or_script
+-
+  id: FILE-271
+  path: deploy-token-detector/lambda-code/sith_node_token_tracker.js
+  extension: .js
+  size_bytes: 2562
+  category: source_or_script
+-
+  id: FILE-272
+  path: deploy-token-detector/lambda-code/unused_token_detector.py
+  extension: .py
+  size_bytes: 2807
+  category: source_or_script
+-
+  id: FILE-273
+  path: deploy-token-detector/scripts/get_token.py
+  extension: .py
+  size_bytes: 8029
+  category: source_or_script
+-
+  id: FILE-274
+  path: requirements.txt
+  extension: .txt
+  size_bytes: 12
+  category: other
+-
+  id: FILE-275
+  path: shared/.DS_Store
+  extension: .DS_Store
+  size_bytes: 10244
+  category: other
+-
+  id: FILE-276
+  path: shared/lambda-code/jedi-python.zip
+  extension: .zip
+  size_bytes: 538
+  category: package_artifact
+-
+  id: FILE-277
+  path: shared/lambda-code/jedi_python.py
+  extension: .py
+  size_bytes: 650
+  category: source_or_script
+-
+  id: FILE-278
+  path: shared/lambda-code/sith-node.zip
+  extension: .zip
+  size_bytes: 497
+  category: package_artifact
+-
+  id: FILE-279
+  path: shared/lambda-code/sith_node.js
+  extension: .js
+  size_bytes: 577
+  category: source_or_script
+-
+  id: FILE-280
+  path: shared/scripts/.DS_Store
+  extension: .DS_Store
+  size_bytes: 6148
+  category: other
+-
+  id: FILE-281
+  path: shared/scripts/easier_get_token.py
+  extension: .py
+  size_bytes: 2145
+  category: source_or_script
+-
+  id: FILE-282
+  path: shared/scripts/flavor_get_token.py
+  extension: .py
+  size_bytes: 6699
+  category: source_or_script
+-
+  id: FILE-283
+  path: shared/scripts/secret_hash.py
+  extension: .py
+  size_bytes: 554
+  category: source_or_script
+-
+  id: FILE-284
+  path: shared/scripts/verify_groups.py
+  extension: .py
+  size_bytes: 3028
+  category: source_or_script

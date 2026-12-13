@@ -1,0 +1,8 @@
+flows:
+  -
+    id: DATA-001
+    summary: User credentials flow to Cognito; Cognito returns tokens; token is sent to API Gateway; API Gateway authorizes and invokes Lambda.
+  -
+    id: DATA-002
+    summary: Token detector extension records token use for later analysis.
+last_updated: "2026-08-06T19:31:53.145946+00:00"

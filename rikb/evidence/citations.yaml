@@ -1,0 +1,24 @@
+-
+  id: EVID-001
+  source:
+    file: README.md
+    heading: Repository overview
+  summary: "an AWS Cognito authentication-flow reference repository with HTTP API, REST API, Lambda route handlers, MFA/token helper scripts, Terraform infrastructure, and lab-oriented documentation."
+-
+  id: EVID-002
+  source:
+    file: repository tree
+    selector: file scan
+  summary: 284 files and 33 directories detected outside excluded generated folders.
+-
+  id: EVID-003
+  source:
+    file: REST/terraform/00-providers.tf
+    selector: "*.tf"
+  summary: 32 Terraform files detected.
+-
+  id: EVID-004
+  source:
+    file: README.md and docs
+    selector: "*.md"
+  summary: 40 Markdown files detected.

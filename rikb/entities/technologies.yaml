@@ -1,0 +1,16 @@
+-
+  id: TECH-001
+  name: Python
+  evidence: Python source files or requirements detected
+-
+  id: TECH-002
+  name: Node.js / JavaScript
+  evidence: JavaScript/TypeScript files detected
+-
+  id: TECH-003
+  name: Terraform
+  evidence: Terraform files detected
+-
+  id: TECH-004
+  name: Markdown Documentation
+  evidence: Markdown documentation detected

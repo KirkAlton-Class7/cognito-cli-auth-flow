@@ -1,0 +1,306 @@
+{
+  "nodes": [
+    {
+      "id": "COMP-001",
+      "label": "HTTP API Implementation",
+      "type": "component"
+    },
+    {
+      "id": "COMP-002",
+      "label": "REST API Implementation",
+      "type": "component"
+    },
+    {
+      "id": "COMP-003",
+      "label": "Token Detector Extension",
+      "type": "component"
+    },
+    {
+      "id": "COMP-004",
+      "label": "Shared Lambda Handlers",
+      "type": "component"
+    },
+    {
+      "id": "COMP-005",
+      "label": "Token Helper Scripts",
+      "type": "component"
+    },
+    {
+      "id": "COMP-006",
+      "label": "Screenshot Assets",
+      "type": "component"
+    }
+  ],
+  "edges": [
+    {
+      "source": "COMP-001",
+      "target": "TECH-001",
+      "relationship": "uses"
+    },
+    {
+      "source": "COMP-001",
+      "target": "TECH-002",
+      "relationship": "uses"
+    },
+    {
+      "source": "COMP-001",
+      "target": "TECH-003",
+      "relationship": "uses"
+    },
+    {
+      "source": "COMP-001",
+      "target": "TECH-004",
+      "relationship": "uses"
+    },
+    {
+      "source": "COMP-002",
+      "target": "TECH-001",
+      "relationship": "uses"
+    },
+    {
+      "source": "COMP-002",
+      "target": "TECH-002",
+      "relationship": "uses"
+    },
+    {
+      "source": "COMP-002",
+      "target": "TECH-003",
+      "relationship": "uses"
+    },
+    {
+      "source": "COMP-002",
+      "target": "TECH-004",
+      "relationship": "uses"
+    },
+    {
+      "source": "COMP-003",
+      "target": "TECH-001",
+      "relationship": "uses"
+    },
+    {
+      "source": "COMP-003",
+      "target": "TECH-002",
+      "relationship": "uses"
+    },
+    {
+      "source": "COMP-003",
+      "target": "TECH-003",
+      "relationship": "uses"
+    },
+    {
+      "source": "COMP-003",
+      "target": "TECH-004",
+      "relationship": "uses"
+    },
+    {
+      "source": "COMP-004",
+      "target": "TECH-001",
+      "relationship": "uses"
+    },
+    {
+      "source": "COMP-004",
+      "target": "TECH-002",
+      "relationship": "uses"
+    },
+    {
+      "source": "COMP-004",
+      "target": "TECH-003",
+      "relationship": "uses"
+    },
+    {
+      "source": "COMP-004",
+      "target": "TECH-004",
+      "relationship": "uses"
+    },
+    {
+      "source": "COMP-005",
+      "target": "TECH-001",
+      "relationship": "uses"
+    },
+    {
+      "source": "COMP-005",
+      "target": "TECH-002",
+      "relationship": "uses"
+    },
+    {
+      "source": "COMP-005",
+      "target": "TECH-003",
+      "relationship": "uses"
+    },
+    {
+      "source": "COMP-005",
+      "target": "TECH-004",
+      "relationship": "uses"
+    },
+    {
+      "source": "COMP-006",
+      "target": "TECH-001",
+      "relationship": "uses"
+    },
+    {
+      "source": "COMP-006",
+      "target": "TECH-002",
+      "relationship": "uses"
+    },
+    {
+      "source": "COMP-006",
+      "target": "TECH-003",
+      "relationship": "uses"
+    },
+    {
+      "source": "COMP-006",
+      "target": "TECH-004",
+      "relationship": "uses"
+    },
+    {
+      "source": "COMP-001",
+      "target": "CLOUD-001",
+      "relationship": "integrates_with"
+    },
+    {
+      "source": "COMP-001",
+      "target": "CLOUD-002",
+      "relationship": "integrates_with"
+    },
+    {
+      "source": "COMP-001",
+      "target": "CLOUD-003",
+      "relationship": "integrates_with"
+    },
+    {
+      "source": "COMP-001",
+      "target": "CLOUD-004",
+      "relationship": "integrates_with"
+    },
+    {
+      "source": "COMP-001",
+      "target": "CLOUD-005",
+      "relationship": "integrates_with"
+    },
+    {
+      "source": "COMP-002",
+      "target": "CLOUD-001",
+      "relationship": "integrates_with"
+    },
+    {
+      "source": "COMP-002",
+      "target": "CLOUD-002",
+      "relationship": "integrates_with"
+    },
+    {
+      "source": "COMP-002",
+      "target": "CLOUD-003",
+      "relationship": "integrates_with"
+    },
+    {
+      "source": "COMP-002",
+      "target": "CLOUD-004",
+      "relationship": "integrates_with"
+    },
+    {
+      "source": "COMP-002",
+      "target": "CLOUD-005",
+      "relationship": "integrates_with"
+    },
+    {
+      "source": "COMP-003",
+      "target": "CLOUD-001",
+      "relationship": "integrates_with"
+    },
+    {
+      "source": "COMP-003",
+      "target": "CLOUD-002",
+      "relationship": "integrates_with"
+    },
+    {
+      "source": "COMP-003",
+      "target": "CLOUD-003",
+      "relationship": "integrates_with"
+    },
+    {
+      "source": "COMP-003",
+      "target": "CLOUD-004",
+      "relationship": "integrates_with"
+    },
+    {
+      "source": "COMP-003",
+      "target": "CLOUD-005",
+      "relationship": "integrates_with"
+    },
+    {
+      "source": "COMP-004",
+      "target": "CLOUD-001",
+      "relationship": "integrates_with"
+    },
+    {
+      "source": "COMP-004",
+      "target": "CLOUD-002",
+      "relationship": "integrates_with"
+    },
+    {
+      "source": "COMP-004",
+      "target": "CLOUD-003",
+      "relationship": "integrates_with"
+    },
+    {
+      "source": "COMP-004",
+      "target": "CLOUD-004",
+      "relationship": "integrates_with"
+    },
+    {
+      "source": "COMP-004",
+      "target": "CLOUD-005",
+      "relationship": "integrates_with"
+    },
+    {
+      "source": "COMP-005",
+      "target": "CLOUD-001",
+      "relationship": "integrates_with"
+    },
+    {
+      "source": "COMP-005",
+      "target": "CLOUD-002",
+      "relationship": "integrates_with"
+    },
+    {
+      "source": "COMP-005",
+      "target": "CLOUD-003",
+      "relationship": "integrates_with"
+    },
+    {
+      "source": "COMP-005",
+      "target": "CLOUD-004",
+      "relationship": "integrates_with"
+    },
+    {
+      "source": "COMP-005",
+      "target": "CLOUD-005",
+      "relationship": "integrates_with"
+    },
+    {
+      "source": "COMP-006",
+      "target": "CLOUD-001",
+      "relationship": "integrates_with"
+    },
+    {
+      "source": "COMP-006",
+      "target": "CLOUD-002",
+      "relationship": "integrates_with"
+    },
+    {
+      "source": "COMP-006",
+      "target": "CLOUD-003",
+      "relationship": "integrates_with"
+    },
+    {
+      "source": "COMP-006",
+      "target": "CLOUD-004",
+      "relationship": "integrates_with"
+    },
+    {
+      "source": "COMP-006",
+      "target": "CLOUD-005",
+      "relationship": "integrates_with"
+    }
+  ]
+}

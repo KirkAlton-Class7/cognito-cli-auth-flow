@@ -1,0 +1,51 @@
+-
+  id: RISK-001
+  summary: Repository scan found local/generated artifacts that can become source-control or security concerns if tracked.
+  evidence:
+    - EVID-002
+    - EVID-003
+  affected_files:
+    - .DS_Store
+    - HTTPS/.DS_Store
+    - HTTPS/labs/.DS_Store
+    - HTTPS/labs/cognito-auth-flow-HTTPS/.DS_Store
+    - REST/.DS_Store
+    - REST/docs/.DS_Store
+    - REST/labs/.DS_Store
+    - REST/labs/cognito-auth-flow-REST/.DS_Store
+    - REST/labs/cognito-auth-flow-REST/lab-docs/.DS_Store
+    - REST/labs/cognito-auth-flow-REST/lab-docs/terraform/.DS_Store
+    - private-local-artifact-FILE-053
+    - REST/labs/cognito-auth-flow-REST/lab-docs/terraform/lambda-code/jedi_python.zip
+    - REST/labs/cognito-auth-flow-REST/lab-docs/terraform/lambda-code/sith_node.zip
+    - REST/labs/cognito-auth-flow-REST/lab-docs/terraform/lambda-code/unused_token_detector.zip
+    - REST/labs/cognito-auth-flow-REST/lab-docs/terraform/lambda-code/waf_log_processor.zip
+    - REST/labs/cognito-auth-flow-REST/lab-docs/terraform/scripts/.DS_Store
+    - private-local-artifact-FILE-074
+    - private-local-artifact-FILE-075
+    - REST/labs/cognito-auth-flow-REST/lab-docs/terraform/terraform.tfvars.example
+    - REST/terraform/.DS_Store
+    - private-local-artifact-FILE-099
+    - REST/terraform/lambda-code/jedi_python.zip
+    - REST/terraform/lambda-code/sith_node.zip
+    - REST/terraform/lambda-code/unused_token_detector.zip
+    - REST/terraform/lambda-code/waf_log_processor.zip
+    - REST/terraform/scripts/.DS_Store
+    - private-local-artifact-FILE-120
+    - private-local-artifact-FILE-121
+    - REST/terraform/terraform.tfvars.example
+    - assets/.DS_Store
+    - deploy-token-detector/.DS_Store
+    - deploy-token-detector/labs/.DS_Store
+    - deploy-token-detector/labs/token-detector/.DS_Store
+    - deploy-token-detector/labs/token-detector/sandbox/.DS_Store
+    - shared/.DS_Store
+    - shared/lambda-code/jedi-python.zip
+    - shared/lambda-code/sith-node.zip
+    - shared/scripts/.DS_Store
+  severity: Medium
+  likelihood: Medium
+  impact: "State files, tfvars, zips, and platform metadata can expose sensitive values or create noisy diffs."
+  mitigation: "Keep ignore rules current, remove committed generated artifacts when safe, and regenerate packages from source."
+  status: open
+  confidence: Medium

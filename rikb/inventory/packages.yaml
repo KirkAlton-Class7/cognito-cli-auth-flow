@@ -1,0 +1,5 @@
+-
+  id: DEP-001
+  path: requirements.txt
+  type: dependency_manifest
+  summary: "boto3>=1.34"

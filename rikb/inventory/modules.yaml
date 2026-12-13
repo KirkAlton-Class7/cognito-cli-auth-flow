@@ -1,0 +1,30 @@
+-
+  id: MOD-001
+  path: HTTPS
+  name: HTTP API Implementation
+  type: implementation
+-
+  id: MOD-002
+  path: REST
+  name: REST API Implementation
+  type: implementation
+-
+  id: MOD-003
+  path: deploy-token-detector
+  name: Token Detector Extension
+  type: extension
+-
+  id: MOD-004
+  path: shared/lambda-code
+  name: Shared Lambda Handlers
+  type: source
+-
+  id: MOD-005
+  path: shared/scripts
+  name: Token Helper Scripts
+  type: tooling
+-
+  id: MOD-006
+  path: assets/images
+  name: Screenshot Assets
+  type: documentation_asset

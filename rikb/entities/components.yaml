@@ -1,0 +1,36 @@
+-
+  id: COMP-001
+  name: HTTP API Implementation
+  path: HTTPS
+  type: implementation
+  summary: Cognito JWT authorizer implementation using API Gateway HTTP API.
+-
+  id: COMP-002
+  name: REST API Implementation
+  path: REST
+  type: implementation
+  summary: Cognito User Pool authorizer implementation using API Gateway REST API and Terraform resources.
+-
+  id: COMP-003
+  name: Token Detector Extension
+  path: deploy-token-detector
+  type: extension
+  summary: "Token-use tracking extension with supporting Lambda code, scripts, runbooks, and labs."
+-
+  id: COMP-004
+  name: Shared Lambda Handlers
+  path: shared/lambda-code
+  type: source
+  summary: Jedi Python and Sith Node.js route handlers reused by implementations.
+-
+  id: COMP-005
+  name: Token Helper Scripts
+  path: shared/scripts
+  type: tooling
+  summary: "Python helper scripts for SECRET_HASH generation, token retrieval, and token claim inspection."
+-
+  id: COMP-006
+  name: Screenshot Assets
+  path: assets/images
+  type: documentation_asset
+  summary: Screenshot sequence supporting lab walkthroughs.

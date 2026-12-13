@@ -1,0 +1,15 @@
+domain: "AWS identity, API authorization, and serverless route validation"
+actors:
+  - Learner
+  - Cloud engineer
+  - Cognito user
+  - API Gateway client
+  - AWS operator
+core_concepts:
+  - Cognito User Pool
+  - API Gateway authorizer
+  - JWT access token
+  - Software-token MFA
+  - Lambda integration
+  - Token detector
+last_updated: "2026-08-06T19:31:53.145946+00:00"

@@ -1,0 +1,24 @@
+dependencies:
+  -
+    id: DEP-001
+    path: requirements.txt
+    type: dependency_manifest
+    summary: "boto3>=1.34"
+technology_dependencies:
+  - Python
+  - Node.js / JavaScript
+  - Terraform
+  - Markdown Documentation
+cloud_dependencies:
+  - Amazon Cognito
+  - Amazon API Gateway
+  - AWS Lambda
+  - Amazon CloudWatch
+  - Amazon DynamoDB
+  - Amazon EventBridge
+  - AWS WAF
+  - Amazon S3
+  - AWS IAM
+  - Amazon Bedrock
+  - Amazon SNS
+last_updated: "2026-08-06T19:31:53.145946+00:00"

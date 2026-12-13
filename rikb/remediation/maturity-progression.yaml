@@ -1,0 +1,6 @@
+current: Production candidate learning repository
+next_target: "Cleaner repository hygiene, stronger validation automation, and clearer generated-artifact boundaries."
+drivers:
+  - documentation
+  - validation
+  - repository hygiene

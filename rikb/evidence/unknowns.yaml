@@ -1,0 +1,8 @@
+-
+  id: UNK-001
+  summary: Live AWS deployment and route validation were not executed during this RIKB analysis.
+  impact: Runtime behavior and cloud configuration should be validated separately.
+-
+  id: UNK-002
+  summary: Whether generated files currently visible in the working tree are tracked intentionally was not determined by this analysis.
+  impact: Cleanup should inspect git tracking before removal.
